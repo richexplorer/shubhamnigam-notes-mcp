@@ -1,0 +1,56 @@
+{
+  "name": "shubhamnigam-notes-mcp",
+  "version": "1.0.0",
+  "description": "Read-only MCP server for Shubham Nigam's articles on AI agents, MCP, LLMs, inference and security (shubhamnigam.com). Search, list and read posts with canonical URLs.",
+  "mcpName": "io.github.richexplorer/shubhamnigam-notes-mcp",
+  "type": "module",
+  "bin": {
+    "shubhamnigam-notes-mcp": "bin/cli.js"
+  },
+  "main": "src/server.js",
+  "exports": {
+    ".": "./src/server.js",
+    "./notes": "./src/notes.js",
+    "./http": "./src/http.js",
+    "./stdio": "./src/stdio.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "start": "node bin/cli.js",
+    "start:http": "node bin/cli.js --http",
+    "test": "node --test test/*.test.js",
+    "test:live": "node scripts/sdk-client-check.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "ai-agents",
+    "llm",
+    "blog",
+    "rss",
+    "shubham-nigam"
+  ],
+  "author": "Shubham Nigam (https://www.shubhamnigam.com)",
+  "license": "MIT",
+  "homepage": "https://www.shubhamnigam.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/richexplorer/shubhamnigam-notes-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/richexplorer/shubhamnigam-notes-mcp/issues"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3"
+  }
+}
