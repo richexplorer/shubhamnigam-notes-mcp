@@ -6,7 +6,7 @@ import { createNotesStore, SITE_URL, RSS_URL } from './notes.js';
 
 export const SERVER_INFO = {
   name: 'shubhamnigam-notes-mcp',
-  title: 'Shubham Nigam Notes',
+  title: 'Shubham Nigam AI Tech Notes',
   version: '1.0.0',
   websiteUrl: `${SITE_URL}/mcp`,
 };
