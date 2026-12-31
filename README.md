@@ -69,6 +69,12 @@ node bin/cli.js --http     # Streamable HTTP at http://127.0.0.1:3000/mcp  (--po
 node bin/cli.js --help
 ```
 
+## Try it on Glama
+
+This server is listed on [Glama](https://glama.ai/mcp/servers/richexplorer/shubhamnigam-notes-mcp). There you can
+browse its tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector)
+before you install anything.
+
 ## Protocol notes
 
 - Transports: stdio (newline-delimited JSON-RPC) and Streamable HTTP in **stateless** mode. POST returns
