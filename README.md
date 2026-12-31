@@ -1,5 +1,7 @@
 # shubhamnigam-notes-mcp
 
+**Shubham Nigam AI Tech Notes**: a read-only MCP server for the articles on shubhamnigam.com.
+
 A small, read-only [Model Context Protocol](https://modelcontextprotocol.io) server for the articles on
 **[shubhamnigam.com](https://www.shubhamnigam.com)**, Shubham Nigam's blog about AI agents and MCP, LLMs and
 local models, inference infrastructure, research papers and security.
