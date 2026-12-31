@@ -1,5 +1,7 @@
 # shubhamnigam-notes-mcp
 
+[![richexplorer/shubhamnigam-notes-mcp MCP server](https://glama.ai/mcp/servers/richexplorer/shubhamnigam-notes-mcp/badges/score.svg)](https://glama.ai/mcp/servers/richexplorer/shubhamnigam-notes-mcp)
+
 **Shubham Nigam AI Tech Notes**: a read-only MCP server for the articles on shubhamnigam.com.
 
 A small, read-only [Model Context Protocol](https://modelcontextprotocol.io) server for the articles on
